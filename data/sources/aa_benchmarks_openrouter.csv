@@ -1,0 +1,689 @@
+openrouter_model_slug,source,model,effort,benchmark,score,score_type,url,fetched
+google/gemini-helium,Artificial Analysis,Gemini Helium,High,Intelligence Index,50.0,index,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,High,Finance & Accounting Index,60.0,index,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,High,Strategy & Ops Index,62.0,index,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,High,Legal Index,60.0,index,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,High,Engineering Index,55.0,index,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,High,Economics Index,58.0,index,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,High,AutomationBench-AA,80.5,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,High,GDP.pdf,36.4,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,High,HLE-Diamond,57.1,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,High,Terminal-Bench 4.1,58.1,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,High,FrontierCode-AA 2.0,37.1,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,High,Terminal-Bench-Science,50.0,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,High,CritPt v2 (Hard Subset),63.5,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,High,CritPt v2,79.1,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,High,AA-Omniscience Accuracy,53.8,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,High,AA-Omniscience Non-Hallucination Rate,84.2,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,High,Coding Agent Index (Antigravity CLI),47.0,index,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Low,Intelligence Index,25.0,index,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Low,Finance & Accounting Index,47.0,index,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Low,Strategy & Ops Index,47.0,index,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Low,Legal Index,45.0,index,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Low,Engineering Index,34.0,index,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Low,Economics Index,44.0,index,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Low,AutomationBench-AA,60.7,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Low,GDP.pdf,38.0,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Low,HLE-Diamond,33.7,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Low,Terminal-Bench 4.1,9.6,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Low,FrontierCode-AA 2.0,9.6,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Low,Terminal-Bench-Science,2.4,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Low,CritPt v2 (Hard Subset),56.0,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Low,CritPt v2,74.0,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Low,AA-Omniscience Accuracy,51.2,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Low,AA-Omniscience Non-Hallucination Rate,70.3,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Low,Coding Agent Index (Antigravity CLI),14.0,index,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Medium,Intelligence Index,40.0,index,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Medium,Finance & Accounting Index,55.0,index,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Medium,Strategy & Ops Index,56.0,index,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Medium,Legal Index,55.0,index,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Medium,Engineering Index,47.0,index,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Medium,Economics Index,53.0,index,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Medium,AutomationBench-AA,69.8,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Medium,GDP.pdf,42.0,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Medium,HLE-Diamond,45.0,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Medium,Terminal-Bench 4.1,39.4,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Medium,FrontierCode-AA 2.0,23.8,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Medium,Terminal-Bench-Science,31.4,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Medium,CritPt v2 (Hard Subset),62.5,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Medium,CritPt v2,78.6,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Medium,AA-Omniscience Accuracy,52.9,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Medium,AA-Omniscience Non-Hallucination Rate,80.1,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Medium,Coding Agent Index (Antigravity CLI),34.0,index,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Minimal,Intelligence Index,21.0,index,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Minimal,Finance & Accounting Index,41.0,index,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Minimal,Strategy & Ops Index,42.0,index,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Minimal,Legal Index,38.0,index,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Minimal,Engineering Index,29.0,index,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Minimal,Economics Index,38.0,index,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Minimal,AutomationBench-AA,57.6,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Minimal,GDP.pdf,32.6,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Minimal,HLE-Diamond,27.1,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Minimal,Terminal-Bench 4.1,7.1,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Minimal,FrontierCode-AA 2.0,6.1,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Minimal,Terminal-Bench-Science,1.9,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Minimal,CritPt v2 (Hard Subset),47.5,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Minimal,CritPt v2,67.4,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Minimal,AA-Omniscience Accuracy,48.7,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Minimal,AA-Omniscience Non-Hallucination Rate,40.8,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Xhigh,Coding Agent Index (Antigravity CLI),50.0,index,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Xhigh,Intelligence Index,55.0,index,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Xhigh,Finance & Accounting Index,64.0,index,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Xhigh,Strategy & Ops Index,66.0,index,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Xhigh,Legal Index,63.0,index,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Xhigh,Engineering Index,59.0,index,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Xhigh,Economics Index,62.0,index,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Xhigh,AutomationBench-AA,85.2,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Xhigh,GDP.pdf,37.4,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Xhigh,HLE-Diamond,64.7,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Xhigh,Terminal-Bench 4.1,61.6,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Xhigh,FrontierCode-AA 2.0,40.2,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Xhigh,Terminal-Bench-Science,59.0,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Xhigh,CritPt v2 (Hard Subset),63.0,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Xhigh,CritPt v2,78.9,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Xhigh,AA-Omniscience Accuracy,55.9,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Xhigh,AA-Omniscience Non-Hallucination Rate,81.9,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Artificial Analysis,Gemini Helium,Xhigh,MKA Climb,54.0,percent,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-helium,Design Arena,Gemini,,Helium Models Arena Game Development Elo,1299,elo,https://openrouter.ai/google/gemini-helium#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,High,Coding Agent Index (Antigravity CLI),50.0,index,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,High,Intelligence Index,47.0,index,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,High,Finance & Accounting Index,57.0,index,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,High,Strategy & Ops Index,58.0,index,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,High,Legal Index,56.0,index,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,High,Healthcare & Medical Index,52.0,index,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,High,Engineering Index,52.0,index,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,High,Economics Index,55.0,index,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,High,AutomationBench-AA,78.6,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,High,GDP.pdf,41.8,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,High,HLE-Diamond,54.9,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,High,Terminal-Bench 4.1,56.1,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,High,Terminal-Bench 4.0,54.0,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,High,FrontierCode-AA 2.0,36.3,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,High,Terminal-Bench-Science,41.4,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,High,CritPt v2 (Hard Subset),61.5,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,High,CritPt v2,78.0,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,High,AA-Omniscience Accuracy,48.2,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,High,AA-Omniscience Non-Hallucination Rate,91.3,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,High,MLCR-AA,27.2,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,High,HealthBench,55.0,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,High,HealthBench Professional,60.1,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Low,Intelligence Index,22.0,index,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Low,Finance & Accounting Index,40.0,index,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Low,Strategy & Ops Index,39.0,index,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Low,Legal Index,41.0,index,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Low,Healthcare & Medical Index,35.0,index,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Low,Engineering Index,32.0,index,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Low,Economics Index,39.0,index,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Low,AutomationBench-AA,52.6,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Low,GDP.pdf,32.0,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Low,HLE-Diamond,32.2,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Low,Terminal-Bench 4.1,6.6,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Low,Terminal-Bench 4.0,6.6,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Low,FrontierCode-AA 2.0,9.3,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Low,Terminal-Bench-Science,2.4,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Low,CritPt v2 (Hard Subset),48.0,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Low,CritPt v2,66.0,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Low,AA-Omniscience Accuracy,46.2,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Low,AA-Omniscience Non-Hallucination Rate,81.2,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Low,MLCR-AA,22.2,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Low,HealthBench,53.9,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Low,HealthBench Professional,50.1,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Medium,Intelligence Index,36.0,index,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Medium,Finance & Accounting Index,52.0,index,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Medium,Strategy & Ops Index,51.0,index,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Medium,Legal Index,51.0,index,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Medium,Healthcare & Medical Index,45.0,index,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Medium,Engineering Index,44.0,index,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Medium,Economics Index,50.0,index,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Medium,AutomationBench-AA,68.7,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Medium,GDP.pdf,41.8,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Medium,HLE-Diamond,47.7,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Medium,Terminal-Bench 4.1,28.3,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Medium,Terminal-Bench 4.0,29.3,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Medium,FrontierCode-AA 2.0,31.5,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Medium,Terminal-Bench-Science,15.2,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Medium,CritPt v2 (Hard Subset),61.0,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Medium,CritPt v2,77.7,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Medium,AA-Omniscience Accuracy,48.3,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Medium,AA-Omniscience Non-Hallucination Rate,87.5,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Medium,MLCR-AA,20.0,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Medium,HealthBench,55.3,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Medium,HealthBench Professional,56.5,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Xhigh,Coding Agent Index (Antigravity CLI),52.0,index,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Xhigh,Intelligence Index,50.0,index,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Xhigh,Finance & Accounting Index,59.0,index,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Xhigh,Strategy & Ops Index,62.0,index,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Xhigh,Legal Index,58.0,index,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Xhigh,Healthcare & Medical Index,54.0,index,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Xhigh,Engineering Index,55.0,index,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Xhigh,Economics Index,57.0,index,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Xhigh,AutomationBench-AA,85.4,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Xhigh,GDP.pdf,38.0,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Xhigh,HLE-Diamond,58.8,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Xhigh,Terminal-Bench 4.1,55.1,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Xhigh,Terminal-Bench 4.0,53.5,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Xhigh,FrontierCode-AA 2.0,39.0,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Xhigh,Terminal-Bench-Science,49.5,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Xhigh,CritPt v2 (Hard Subset),66.0,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Xhigh,CritPt v2,80.6,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Xhigh,AA-Omniscience Accuracy,50.5,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Xhigh,AA-Omniscience Non-Hallucination Rate,91.5,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Xhigh,MLCR-AA,21.1,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Xhigh,HealthBench,52.6,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Artificial Analysis,Gemini 4 Hydrogen,Xhigh,HealthBench Professional,60.6,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Design Arena,Gemini,,4 Hydrogen Agents Arena Codetovideo Elo,1252,elo,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Design Arena,Gemini,,4 Hydrogen Agents Arena Mobile Apps Elo,1243,elo,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Design Arena,Gemini,,4 Hydrogen Agents Arena Pdf Elo,1250,elo,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Design Arena,Gemini,,4 Hydrogen Agents Arena Spreadsheet Elo,1180,elo,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Design Arena,Gemini,,4 Hydrogen Models Arena 3D Elo,1382,elo,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Design Arena,Gemini,,4 Hydrogen Models Arena Asciiart Elo,1445,elo,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Design Arena,Gemini,,4 Hydrogen Models Arena Code Categories Elo,1375,elo,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Design Arena,Gemini,,4 Hydrogen Models Arena Data Visualization Elo,1289,elo,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Design Arena,Gemini,,4 Hydrogen Models Arena Game Development Elo,1312,elo,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Design Arena,Gemini,,4 Hydrogen Models Arena SVG Elo,1365,elo,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Design Arena,Gemini,,4 Hydrogen Models Arena UI Component Elo,1319,elo,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Design Arena,Gemini,,4 Hydrogen Models Arena Website Elo,1354,elo,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Vals AI,Gemini,,4 Hydrogen Autoform-Hard,64.3,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Vals AI,Gemini,,4 Hydrogen EMB v1.1,75.8,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Vals AI,Gemini,,4 Hydrogen Finance Agent v2.1,65.1,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Vals AI,Gemini,,4 Hydrogen Vals Finance Index,66.1,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Vals AI,Gemini,,4 Hydrogen HLAB-Vals-1.1,11.3,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Vals AI,Gemini,,4 Hydrogen Vals Legal Index,76.4,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Vals AI,Gemini,,4 Hydrogen Legal Research Bench v2,61.1,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Vals AI,Gemini,,4 Hydrogen Robo-bench,14.6,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Vals AI,Gemini,,4 Hydrogen Tax Agent Bench,52.3,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Vals AI,Gemini,,4 Hydrogen Terminal-Bench 4.1,53.5,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Vals AI,Gemini,,4 Hydrogen Vals Index,67.3,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-hydrogen,Vals AI,Gemini,,4 Hydrogen Vibe Code Bench v1.1.1,76.2,percent,https://openrouter.ai/google/gemini-4-hydrogen#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,High,Intelligence Index,57.0,index,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,High,Finance & Accounting Index,64.0,index,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,High,Strategy & Ops Index,66.0,index,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,High,Legal Index,64.0,index,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,High,Healthcare & Medical Index,59.0,index,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,High,Engineering Index,61.0,index,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,High,Economics Index,62.0,index,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,High,AutomationBench-AA,87.3,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,High,GDP.pdf,42.0,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,High,HLE-Diamond,68.4,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,High,Terminal-Bench 4.1,63.6,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,High,Terminal-Bench 4.0,61.6,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,High,FrontierCode-AA 2.0,43.3,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,High,Terminal-Bench-Science,65.7,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,High,CritPt v2 (Hard Subset),59.0,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,High,CritPt v2,76.6,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,High,AA-Omniscience Accuracy,59.4,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,High,AA-Omniscience Non-Hallucination Rate,86.1,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,High,MLCR-AA,28.9,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,High,HealthBench,54.6,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,High,HealthBench Professional,63.0,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,High,MKA Climb,55.0,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,High,Coding Agent Index (Antigravity CLI),55.0,index,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Low,Intelligence Index,39.0,index,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Low,Finance & Accounting Index,54.0,index,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Low,Strategy & Ops Index,54.0,index,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Low,Legal Index,55.0,index,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Low,Healthcare & Medical Index,49.0,index,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Low,Engineering Index,46.0,index,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Low,Economics Index,53.0,index,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Low,AutomationBench-AA,70.4,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Low,GDP.pdf,43.6,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Low,HLE-Diamond,54.2,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Low,Terminal-Bench 4.1,32.8,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Low,Terminal-Bench 4.0,32.8,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Low,FrontierCode-AA 2.0,26.9,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Low,Terminal-Bench-Science,27.1,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Low,CritPt v2 (Hard Subset),62.0,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Low,CritPt v2,78.0,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Low,AA-Omniscience Accuracy,56.6,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Low,AA-Omniscience Non-Hallucination Rate,81.3,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Low,MLCR-AA,26.1,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Low,HealthBench,54.3,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Low,HealthBench Professional,60.9,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Low,MKA Climb,43.0,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Medium,Intelligence Index,51.0,index,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Medium,Finance & Accounting Index,60.0,index,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Medium,Strategy & Ops Index,61.0,index,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Medium,Legal Index,61.0,index,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Medium,Healthcare & Medical Index,55.0,index,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Medium,Engineering Index,56.0,index,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Medium,Economics Index,59.0,index,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Medium,AutomationBench-AA,78.4,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Medium,GDP.pdf,43.2,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Medium,HLE-Diamond,63.6,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Medium,Terminal-Bench 4.1,55.1,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Medium,Terminal-Bench 4.0,54.5,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Medium,FrontierCode-AA 2.0,36.9,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Medium,Terminal-Bench-Science,54.8,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Medium,CritPt v2 (Hard Subset),61.5,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Medium,CritPt v2,78.0,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Medium,AA-Omniscience Accuracy,57.9,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Medium,AA-Omniscience Non-Hallucination Rate,83.8,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Medium,MLCR-AA,30.6,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Medium,HealthBench,54.6,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Medium,HealthBench Professional,63.2,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Medium,MKA Climb,51.0,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Xhigh,Intelligence Index,59.0,index,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Xhigh,Finance & Accounting Index,66.0,index,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Xhigh,Strategy & Ops Index,68.0,index,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Xhigh,Legal Index,66.0,index,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Xhigh,Healthcare & Medical Index,62.0,index,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Xhigh,Engineering Index,63.0,index,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Xhigh,Economics Index,64.0,index,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Xhigh,AutomationBench-AA,89.3,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Xhigh,GDP.pdf,41.0,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Xhigh,Harvey LAB-AA,5.8,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Xhigh,HLE-Diamond,71.3,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Xhigh,Terminal-Bench 4.1,65.2,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Xhigh,Terminal-Bench 4.0,63.6,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Xhigh,FrontierCode-AA 2.0,44.4,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Xhigh,Terminal-Bench-Science,70.0,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Xhigh,CritPt v2 (Hard Subset),60.5,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Xhigh,CritPt v2,77.4,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Xhigh,AA-Omniscience Accuracy,60.5,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Xhigh,AA-Omniscience Non-Hallucination Rate,85.6,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Xhigh,MLCR-AA,31.7,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Xhigh,HealthBench,53.0,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Xhigh,HealthBench Professional,64.1,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Xhigh,MKA Climb,56.0,percent,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Artificial Analysis,Gemini 4 Neon,Xhigh,Coding Agent Index (Antigravity CLI),59.0,index,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Design Arena,Gemini,,4 Neon Agents Arena Codeart Elo,1276,elo,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Design Arena,Gemini,,4 Neon Agents Arena Codetovideo Elo,1339,elo,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Design Arena,Gemini,,4 Neon Agents Arena Full Stack Elo,1385,elo,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Design Arena,Gemini,,4 Neon Agents Arena Mobile Apps Elo,1298,elo,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Design Arena,Gemini,,4 Neon Agents Arena Pdf Elo,1295,elo,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Design Arena,Gemini,,4 Neon Agents Arena Spreadsheet Elo,1266,elo,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Design Arena,Gemini,,4 Neon Agents Arena Webapps Elo,1292,elo,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Design Arena,Gemini,,4 Neon Models Arena 3D Elo,1457,elo,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Design Arena,Gemini,,4 Neon Models Arena Asciiart Elo,1472,elo,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Design Arena,Gemini,,4 Neon Models Arena Code Categories Elo,1433,elo,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Design Arena,Gemini,,4 Neon Models Arena Data Visualization Elo,1339,elo,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Design Arena,Gemini,,4 Neon Models Arena Game Development Elo,1388,elo,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Design Arena,Gemini,,4 Neon Models Arena SVG Elo,1388,elo,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Design Arena,Gemini,,4 Neon Models Arena UI Component Elo,1352,elo,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-neon,Design Arena,Gemini,,4 Neon Models Arena Website Elo,1385,elo,https://openrouter.ai/google/gemini-4-neon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,High,Intelligence Index,55.0,index,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,High,Finance & Accounting Index,62.0,index,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,High,Strategy & Ops Index,62.0,index,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,High,Legal Index,63.0,index,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,High,Healthcare & Medical Index,55.0,index,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,High,Engineering Index,60.0,index,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,High,Economics Index,62.0,index,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,High,AutomationBench-AA,77.5,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,High,GDP.pdf,41.2,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,High,Harvey LAB-AA,3.9,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,High,GDPval-AA,61.6,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,High,HLE-Diamond,69.1,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,High,Terminal-Bench 4.1,66.2,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,High,Terminal-Bench 4.0,65.2,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,High,FrontierCode-AA 2.0,40.6,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,High,Terminal-Bench-Science,64.8,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,High,CritPt v2 (Hard Subset),69.0,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,High,CritPt v2,82.3,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,High,AA-Omniscience Accuracy,58.3,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,High,AA-Omniscience Non-Hallucination Rate,88.6,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,High,MLCR-AA,19.4,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,High,VIALS-AA,64.0,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,High,MKA Climb,54.0,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,High,Coding Agent Index (Antigravity CLI),55.0,index,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Low,Intelligence Index,50.0,index,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Low,Finance & Accounting Index,58.0,index,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Low,Strategy & Ops Index,58.0,index,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Low,Legal Index,56.0,index,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Low,Healthcare & Medical Index,52.0,index,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Low,Engineering Index,55.0,index,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Low,Economics Index,57.0,index,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Low,AutomationBench-AA,75.6,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Low,GDP.pdf,43.4,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Low,HLE-Diamond,61.9,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Low,Terminal-Bench 4.1,62.1,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Low,Terminal-Bench 4.0,62.6,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Low,FrontierCode-AA 2.0,29.6,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Low,Terminal-Bench-Science,61.9,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Low,CritPt v2 (Hard Subset),65.0,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Low,CritPt v2,79.7,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Low,AA-Omniscience Accuracy,49.2,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Low,AA-Omniscience Non-Hallucination Rate,80.2,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Low,MLCR-AA,18.9,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Medium,Intelligence Index,53.0,index,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Medium,Finance & Accounting Index,59.0,index,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Medium,Strategy & Ops Index,58.0,index,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Medium,Legal Index,60.0,index,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Medium,Healthcare & Medical Index,53.0,index,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Medium,Engineering Index,59.0,index,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Medium,Economics Index,59.0,index,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Medium,AutomationBench-AA,76.7,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Medium,GDP.pdf,38.0,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Medium,HLE-Diamond,67.4,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Medium,Terminal-Bench 4.1,61.6,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Medium,Terminal-Bench 4.0,60.6,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Medium,FrontierCode-AA 2.0,39.5,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Medium,Terminal-Bench-Science,62.4,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Medium,CritPt v2 (Hard Subset),69.0,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Medium,CritPt v2,82.3,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Medium,AA-Omniscience Accuracy,48.9,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Medium,AA-Omniscience Non-Hallucination Rate,95.8,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Medium,MLCR-AA,18.3,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Artificial Analysis,Gemini 4 Carbon,Medium,MMMU-Pro,89.0,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Design Arena,Gemini,,4 Carbon Agents Arena Codetovideo Elo,1254,elo,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Design Arena,Gemini,,4 Carbon Agents Arena Full Stack Elo,1349,elo,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Design Arena,Gemini,,4 Carbon Agents Arena Mobile Apps Elo,1282,elo,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Design Arena,Gemini,,4 Carbon Agents Arena Pdf Elo,1314,elo,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Design Arena,Gemini,,4 Carbon Agents Arena Spreadsheet Elo,1201,elo,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Design Arena,Gemini,,4 Carbon Agents Arena Webapps Elo,1299,elo,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Design Arena,Gemini,,4 Carbon Models Arena 3D Elo,1443,elo,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Design Arena,Gemini,,4 Carbon Models Arena Code Categories Elo,1432,elo,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Design Arena,Gemini,,4 Carbon Models Arena Data Visualization Elo,1335,elo,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Design Arena,Gemini,,4 Carbon Models Arena Game Development Elo,1394,elo,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Design Arena,Gemini,,4 Carbon Models Arena SVG Elo,1448,elo,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Design Arena,Gemini,,4 Carbon Models Arena UI Component Elo,1367,elo,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Design Arena,Gemini,,4 Carbon Models Arena Website Elo,1384,elo,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Vals AI,Gemini,,4 Carbon Autoform-Hard,71.4,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Vals AI,Gemini,,4 Carbon EMB v1.1,76.5,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Vals AI,Gemini,,4 Carbon Finance Agent v2.1,67.2,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Vals AI,Gemini,,4 Carbon Vals Finance Index,67.0,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Vals AI,Gemini,,4 Carbon HLAB-Vals-1.1,17.5,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Vals AI,Gemini,,4 Carbon Vals Legal Index,80.0,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Vals AI,Gemini,,4 Carbon Legal Research Bench v2,63.9,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Vals AI,Gemini,,4 Carbon Robo-bench,3.1,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Vals AI,Gemini,,4 Carbon Vals RSI Index,27.7,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Vals AI,Gemini,,4 Carbon Tax Agent Bench,51.8,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Vals AI,Gemini,,4 Carbon Terminal-Bench 4.1,64.1,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Vals AI,Gemini,,4 Carbon Vals Index,69.3,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Vals AI,Gemini,,4 Carbon Vibe Code Bench 1-100 v1.1,49.7,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+google/gemini-4-carbon,Vals AI,Gemini,,4 Carbon Vibe Code Bench v1.1.1,75.8,percent,https://openrouter.ai/google/gemini-4-carbon#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,High,AutomationBench-AA,53.9,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,High,HLE-Diamond,25.0,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,High,Terminal-Bench 4.1,37.4,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,High,FrontierCode-AA 2.0,24.3,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,High,Terminal-Bench-Science,19.5,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,High,CritPt v2 (Hard Subset),45.5,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,High,CritPt v2,68.3,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,High,AA-Omniscience Accuracy,35.1,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,High,AA-Omniscience Non-Hallucination Rate,48.0,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,High,MMMU-Pro,76.0,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,Low,Intelligence Index,27.0,index,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,Low,Finance & Accounting Index,38.0,index,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,Low,Strategy & Ops Index,43.0,index,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,Low,Legal Index,34.0,index,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,Low,Engineering Index,30.0,index,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,Low,Economics Index,37.0,index,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,Low,AutomationBench-AA,48.3,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,Low,GDP.pdf,30.8,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,Low,HLE-Diamond,14.3,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,Low,Terminal-Bench 4.1,33.8,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,Low,FrontierCode-AA 2.0,16.2,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,Low,Terminal-Bench-Science,15.7,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,Low,CritPt v2 (Hard Subset),49.0,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,Low,CritPt v2,66.6,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,Low,AA-Omniscience Accuracy,31.8,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,Low,AA-Omniscience Non-Hallucination Rate,46.1,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,Low,MMMU-Pro,71.0,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,Max,Intelligence Index,37.0,index,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,Max,Finance & Accounting Index,50.0,index,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,Max,Strategy & Ops Index,50.0,index,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,Max,Legal Index,45.0,index,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,Max,Healthcare & Medical Index,42.0,index,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,Max,Engineering Index,43.0,index,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,Max,Economics Index,50.0,index,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,Max,AutomationBench-AA,57.6,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,Max,GDP.pdf,42.8,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,Max,HLE-Diamond,36.9,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,Max,Terminal-Bench 4.1,46.5,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,Max,FrontierCode-AA 2.0,28.2,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,Max,Terminal-Bench-Science,24.8,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,Max,CritPt v2 (Hard Subset),52.0,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,Max,CritPt v2,70.0,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,Max,AA-Omniscience Accuracy,26.0,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,Max,AA-Omniscience Non-Hallucination Rate,88.1,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,Max,MLCR-AA,20.6,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Artificial Analysis,GLM-5.4,Max,MMMU-Pro,79.0,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Design Arena,GLM-5.4,,Agents Arena Androidnative Elo,1224,elo,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Design Arena,GLM-5.4,,Agents Arena Blender3d Elo,1148,elo,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Design Arena,GLM-5.4,,Agents Arena Codetovideo Elo,1209,elo,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Design Arena,GLM-5.4,,Agents Arena Full Stack Elo,1376,elo,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Design Arena,GLM-5.4,,Agents Arena Mobile Apps Elo,1292,elo,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Design Arena,GLM-5.4,,Agents Arena Pdf Elo,1281,elo,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Design Arena,GLM-5.4,,Agents Arena Python-Pptxslides Elo,1135,elo,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Design Arena,GLM-5.4,,Agents Arena Spreadsheet Elo,1155,elo,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Design Arena,GLM-5.4,,Models Arena 3D Elo,1303,elo,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Design Arena,GLM-5.4,,Models Arena Code Categories Elo,1342,elo,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Design Arena,GLM-5.4,,Models Arena Game Development Elo,1282,elo,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Design Arena,GLM-5.4,,Models Arena UI Component Elo,1307,elo,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Design Arena,GLM-5.4,,Models Arena Website Elo,1317,elo,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Vals AI,GLM,,5.4 Autoform-Hard,0.0,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Vals AI,GLM,,5.4 EMB v1.1,69.9,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Vals AI,GLM,,5.4 Finance Agent v2.1,62.6,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Vals AI,GLM,,5.4 Vals Finance Index,60.5,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Vals AI,GLM,,5.4 HLAB-Vals-1.1,10.0,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Vals AI,GLM,,5.4 IOI,66.7,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Vals AI,GLM,,5.4 Vals Legal Index,74.7,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Vals AI,GLM,,5.4 Legal Research Bench v2,53.4,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Vals AI,GLM,,5.4 Tax Agent Bench,42.2,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Vals AI,GLM,,5.4 Terminal-Bench 4.1,39.9,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Vals AI,GLM,,5.4 Vals Index,56.1,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+z-ai/glm-5.4,Vals AI,GLM,,5.4 Vibe Code Bench v1.1.1,64.1,percent,https://openrouter.ai/z-ai/glm-5.4#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,High,Intelligence Index,33.0,index,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,High,Finance & Accounting Index,51.0,index,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,High,Strategy & Ops Index,55.0,index,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,High,Legal Index,49.0,index,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,High,Healthcare & Medical Index,46.0,index,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,High,Engineering Index,39.0,index,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,High,Economics Index,49.0,index,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,High,AutomationBench-AA,65.1,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,High,GDP.pdf,45.2,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,High,AA-AnalystAgent,55.0,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,High,HLE,42.3,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,High,AA-LCR,77.0,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,High,GDPval-AA,61.0,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,High,CritPt,18.0,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,High,HLE-Diamond,23.6,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,High,Terminal-Bench 4.1,24.7,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,High,SciCode,57.8,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,High,Terminal-Bench 4.0,24.7,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,High,FrontierCode-AA 2.0,27.5,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,High,FrontierCode 1.1,34.2,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,High,Terminal-Bench-Science,9.5,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,High,CritPt v2 (Hard Subset),37.0,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,High,CritPt v2,55.7,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,High,AA-Omniscience Accuracy,41.8,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,High,AA-Omniscience Non-Hallucination Rate,79.8,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,High,MLCR-AA,18.9,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Low,Intelligence Index,28.0,index,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Low,Finance & Accounting Index,45.0,index,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Low,Strategy & Ops Index,48.0,index,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Low,Legal Index,46.0,index,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Low,Healthcare & Medical Index,42.0,index,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Low,Engineering Index,34.0,index,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Low,Economics Index,44.0,index,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Low,AutomationBench-AA,50.2,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Low,GDP.pdf,42.2,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Low,HLE,39.2,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Low,AA-LCR,80.0,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Low,GDPval-AA,54.5,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Low,CritPt,13.4,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Low,HLE-Diamond,18.5,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Low,Terminal-Bench 4.1,16.2,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Low,SciCode,54.9,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Low,Terminal-Bench 4.0,16.2,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Low,FrontierCode-AA 2.0,21.8,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Low,FrontierCode 1.1,39.6,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Low,Terminal-Bench-Science,4.8,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Low,CritPt v2 (Hard Subset),43.5,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Low,CritPt v2,62.3,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Low,AA-Omniscience Accuracy,45.7,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Low,AA-Omniscience Non-Hallucination Rate,66.2,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Low,MLCR-AA,21.1,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Low,MMMU-Pro,78.0,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Xhigh,Intelligence Index,34.0,index,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Xhigh,Finance & Accounting Index,53.0,index,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Xhigh,Strategy & Ops Index,58.0,index,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Xhigh,Legal Index,50.0,index,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Xhigh,Healthcare & Medical Index,46.0,index,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Xhigh,Engineering Index,39.0,index,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Xhigh,Economics Index,49.0,index,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Xhigh,Cyber Index,56.0,index,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Xhigh,AutomationBench-AA,68.7,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Xhigh,GDP.pdf,45.2,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Xhigh,AA-AnalystAgent,52.5,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Xhigh,ITBench-AA,42.1,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Xhigh,Harvey LAB-AA,9.4,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Xhigh,HLE,43.1,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Xhigh,AA-LCR,76.7,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Xhigh,GDPval-AA,61.0,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Xhigh,CritPt,17.7,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Xhigh,HLE-Diamond,23.2,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Xhigh,Terminal-Bench 4.1,24.2,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Xhigh,SciCode,57.4,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Xhigh,Terminal-Bench 4.0,25.8,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Xhigh,FrontierCode-AA 2.0,28.9,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Xhigh,FrontierCode 1.1,33.8,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Xhigh,Terminal-Bench-Science,11.4,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Xhigh,CritPt v2 (Hard Subset),33.5,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Xhigh,CritPt v2,51.4,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Xhigh,AA-Omniscience Accuracy,42.7,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Xhigh,AA-Omniscience Non-Hallucination Rate,80.0,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Xhigh,CWE-Bench-AA,68.0,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Xhigh,DeepsecBench-AA,27.0,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Xhigh,CyberGym-E2E-AA,74.0,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Xhigh,MLCR-AA,20.0,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Xhigh,HealthBench,56.0,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Xhigh,HealthBench Professional,55.8,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Xhigh,VIALS-AA,38.0,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Xhigh,MKA Climb,40.0,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Artificial Analysis,Grok 4.7,Xhigh,Coding Agent Index (Grok Build),42.0,index,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Design Arena,Grok,,4.7 Agents Arena Androidnative Elo,1233,elo,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Design Arena,Grok,,4.7 Agents Arena Blender3d Elo,1163,elo,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Design Arena,Grok,,4.7 Agents Arena Codetovideo Elo,1082,elo,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Design Arena,Grok,,4.7 Agents Arena Full Stack Elo,1322,elo,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Design Arena,Grok,,4.7 Agents Arena Mobile Apps Elo,1234,elo,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Design Arena,Grok,,4.7 Agents Arena Pdf Elo,1214,elo,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Design Arena,Grok,,4.7 Agents Arena Spreadsheet Elo,1370,elo,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Design Arena,Grok,,4.7 Models Arena 3D Elo,1224,elo,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Design Arena,Grok,,4.7 Models Arena Code Categories Elo,1319,elo,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Design Arena,Grok,,4.7 Models Arena Data Visualization Elo,1218,elo,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Design Arena,Grok,,4.7 Models Arena Game Development Elo,1271,elo,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Design Arena,Grok,,4.7 Models Arena SVG Elo,1306,elo,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Design Arena,Grok,,4.7 Models Arena UI Component Elo,1271,elo,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Design Arena,Grok,,4.7 Models Arena Website Elo,1293,elo,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Vals AI,Grok,,4.7 Access to Justice Benchmark,73.7,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Vals AI,Grok,,4.7 BioMysteryBench,69.3,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Vals AI,Grok,,4.7 Code Migration v1.1,53.2,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Vals AI,Grok,,4.7 CyberBench v1.1,69.5,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Vals AI,Grok,,4.7 CyberOffense,42.3,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Vals AI,Grok,,4.7 EMB v1.1,71.5,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Vals AI,Grok,,4.7 Finance Agent v2.1,60.6,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Vals AI,Grok,,4.7 Vals Finance Index,58.8,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Vals AI,Grok,,4.7 Financial Coaching Bench,74.1,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Vals AI,Grok,,4.7 HLAB-Vals-1.1,18.3,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Vals AI,Grok,,4.7 Immigration,68.0,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Vals AI,Grok,,4.7 IOI,57.7,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Vals AI,Grok,,4.7 LegalBench,84.4,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Vals AI,Grok,,4.7 Vals Legal Index,75.0,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Vals AI,Grok,,4.7 Legal Research Bench v2,53.8,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Vals AI,Grok,,4.7 MedCode,49.6,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Vals AI,Grok,,4.7 MedScribe,89.4,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Vals AI,Grok,,4.7 MysteryMechanism,25.2,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Vals AI,Grok,,4.7 ProgramBench,0.5,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Vals AI,Grok,,4.7 ProofBench v1.1,26.0,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Vals AI,Grok,,4.7 Public Benefits Bench v1.1,65.6,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Vals AI,Grok,,4.7 Robo-bench,0.8,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Vals AI,Grok,,4.7 Vals RSI Index,20.2,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Vals AI,Grok,,4.7 SAGE,88.7,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Vals AI,Grok,,4.7 Vals Science Index,35.3,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Vals AI,Grok,,4.7 SRE Bench,3.8,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Vals AI,Grok,,4.7 SWE-bench Multimodal,42.9,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Vals AI,Grok,,4.7 Tax Agent Bench,35.8,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Vals AI,Grok,,4.7 Terminal-Bench 4.0,28.8,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Vals AI,Grok,,4.7 Terminal-Bench-Science,11.4,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Vals AI,Grok,,4.7 Vals Index,56.5,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Vals AI,Grok,,4.7 Vibe Code Bench 1-100 v1.1,26.4,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+x-ai/grok-4.7,Vals AI,Grok,,4.7 Vibe Code Bench v1.1.1,69.1,percent,https://openrouter.ai/x-ai/grok-4.7#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,High,Coding Agent Index (Antigravity CLI),45.0,index,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,High,Healthcare & Medical Index,50.0,index,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,High,AutomationBench-AA,76.6,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,High,AA-AnalystAgent,48.8,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,High,Harvey LAB-AA,3.9,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,High,HLE,57.1,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,High,AA-LCR,79.7,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,High,GDPval-AA,56.8,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,High,CritPt,27.1,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,High,HLE-Diamond,56.7,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,High,Terminal-Bench 4.1,58.1,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,High,SciCode,61.8,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,High,Terminal-Bench 4.0,57.1,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,High,FrontierCode-AA 2.0,25.7,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,High,FrontierCode 1.1,43.5,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,High,Terminal-Bench-Science,52.9,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,High,CritPt v2 (Hard Subset),52.5,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,High,CritPt v2,72.9,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,High,AA-Omniscience Accuracy,48.3,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,High,AA-Omniscience Non-Hallucination Rate,95.7,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,High,MLCR-AA,13.9,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,High,HealthBench,49.1,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,High,HealthBench Professional,55.1,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,High,VIALS-AA,60.0,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,High,MKA Climb,51.0,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,Medium,AutomationBench-AA,70.5,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,Medium,HLE,49.9,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,Medium,AA-LCR,78.3,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,Medium,GDPval-AA,54.0,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,Medium,CritPt,23.1,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,Medium,HLE-Diamond,42.5,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,Medium,Terminal-Bench 4.1,56.1,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,Medium,SciCode,58.9,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,Medium,Terminal-Bench 4.0,55.1,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,Medium,FrontierCode-AA 2.0,25.0,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,Medium,Terminal-Bench-Science,48.6,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,Medium,CritPt v2 (Hard Subset),53.5,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,Medium,CritPt v2,71.7,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,Medium,AA-Omniscience Accuracy,49.0,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,Medium,AA-Omniscience Non-Hallucination Rate,84.6,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Artificial Analysis,Gemini 4 Argon,Medium,MMMU-Pro,88.0,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Design Arena,Gemini 4 Argon Agents Arena Agenticgamedev Elo,,Gemini 4 Argon Agents Arena Agenticgamedev Elo,1265,elo,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Design Arena,Gemini 4 Argon Agents Arena Blender3d Elo,,Gemini 4 Argon Agents Arena Blender3d Elo,1326,elo,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Design Arena,Gemini 4 Argon Agents Arena Codetovideo Elo,,Gemini 4 Argon Agents Arena Codetovideo Elo,1230,elo,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Design Arena,Gemini 4 Argon Agents Arena Full Stack Elo,,Gemini 4 Argon Agents Arena Full Stack Elo,1314,elo,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Design Arena,Gemini 4 Argon Agents Arena Mobile Apps Elo,,Gemini 4 Argon Agents Arena Mobile Apps Elo,1219,elo,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Design Arena,Gemini 4 Argon Agents Arena Pdf Elo,,Gemini 4 Argon Agents Arena Pdf Elo,1229,elo,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Design Arena,Gemini 4 Argon Agents Arena Spreadsheet Elo,,Gemini 4 Argon Agents Arena Spreadsheet Elo,1126,elo,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Design Arena,Gemini 4 Argon Agents Arena Webapps Elo,,Gemini 4 Argon Agents Arena Webapps Elo,1264,elo,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Design Arena,Gemini 4 Argon Models Arena 3D Elo,,Gemini 4 Argon Models Arena 3D Elo,1328,elo,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Design Arena,Gemini 4 Argon Models Arena Code Categories Elo,,Gemini 4 Argon Models Arena Code Categories Elo,1382,elo,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Design Arena,Gemini 4 Argon Models Arena Data Visualization Elo,,Gemini 4 Argon Models Arena Data Visualization Elo,1318,elo,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Design Arena,Gemini 4 Argon Models Arena Game Development Elo,,Gemini 4 Argon Models Arena Game Development Elo,1330,elo,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Design Arena,Gemini 4 Argon Models Arena SVG Elo,,Gemini 4 Argon Models Arena SVG Elo,1388,elo,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Design Arena,Gemini 4 Argon Models Arena UI Component Elo,,Gemini 4 Argon Models Arena UI Component Elo,1319,elo,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Design Arena,Gemini 4 Argon Models Arena Website Elo,,Gemini 4 Argon Models Arena Website Elo,1367,elo,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Vals AI,Gemini 4 Argon Access to Justice Benchmark,,Gemini 4 Argon Access to Justice Benchmark,68.5,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Vals AI,Gemini 4 Argon Autoform-Hard,,Gemini 4 Argon Autoform-Hard,48.2,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Vals AI,Gemini 4 Argon BioMysteryBench,,Gemini 4 Argon BioMysteryBench,76.3,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Vals AI,Gemini 4 Argon Code Migration v1.1,,Gemini 4 Argon Code Migration v1.1,70.8,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Vals AI,Gemini 4 Argon CyberBench v1.1,,Gemini 4 Argon CyberBench v1.1,77.9,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Vals AI,Gemini 4 Argon EMB v1.1,,Gemini 4 Argon EMB v1.1,74.8,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Vals AI,Gemini 4 Argon Finance Agent v2.1,,Gemini 4 Argon Finance Agent v2.1,67.7,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Vals AI,Gemini 4 Argon Vals Finance Index,,Gemini 4 Argon Vals Finance Index,66.0,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Vals AI,Gemini 4 Argon Financial Coaching Bench,,Gemini 4 Argon Financial Coaching Bench,73.1,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Vals AI,Gemini 4 Argon HLAB-Vals-1.1,,Gemini 4 Argon HLAB-Vals-1.1,27.1,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Vals AI,Gemini 4 Argon Immigration,,Gemini 4 Argon Immigration,68.1,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Vals AI,Gemini 4 Argon IOI,,Gemini 4 Argon IOI,100.0,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Vals AI,Gemini 4 Argon LegalBench,,Gemini 4 Argon LegalBench,88.3,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Vals AI,Gemini 4 Argon Vals Legal Index,,Gemini 4 Argon Vals Legal Index,79.7,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Vals AI,Gemini 4 Argon Legal Research Bench v2,,Gemini 4 Argon Legal Research Bench v2,63.0,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Vals AI,Gemini 4 Argon MedCode,,Gemini 4 Argon MedCode,58.8,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Vals AI,Gemini 4 Argon MedScribe,,Gemini 4 Argon MedScribe,87.4,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Vals AI,Gemini 4 Argon MysteryMechanism,,Gemini 4 Argon MysteryMechanism,45.5,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Vals AI,Gemini 4 Argon ProgramBench,,Gemini 4 Argon ProgramBench,2.5,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Vals AI,Gemini 4 Argon ProofBench v1.1,,Gemini 4 Argon ProofBench v1.1,99.0,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Vals AI,Gemini 4 Argon Public Benefits Bench v1.1,,Gemini 4 Argon Public Benefits Bench v1.1,69.8,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Vals AI,Gemini 4 Argon Robo-bench,,Gemini 4 Argon Robo-bench,10.8,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Vals AI,Gemini 4 Argon Vals RSI Index,,Gemini 4 Argon Vals RSI Index,30.6,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Vals AI,Gemini 4 Argon SAGE,,Gemini 4 Argon SAGE,89.5,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Vals AI,Gemini 4 Argon Vals Science Index,,Gemini 4 Argon Vals Science Index,56.8,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Vals AI,Gemini 4 Argon SRE Bench,,Gemini 4 Argon SRE Bench,44.3,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Vals AI,Gemini 4 Argon SWE-bench Multimodal,,Gemini 4 Argon SWE-bench Multimodal,56.0,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Vals AI,Gemini 4 Argon Tax Agent Bench,,Gemini 4 Argon Tax Agent Bench,49.2,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Vals AI,Gemini 4 Argon Terminal-Bench 4.0,,Gemini 4 Argon Terminal-Bench 4.0,57.6,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Vals AI,Gemini 4 Argon Terminal-Bench-Science,,Gemini 4 Argon Terminal-Bench-Science,48.6,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Vals AI,Gemini 4 Argon Vals Index,,Gemini 4 Argon Vals Index,67.4,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Vals AI,Gemini 4 Argon Vibe Code Bench 1-100,,Gemini 4 Argon Vibe Code Bench 1-100,21.2,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
+google/gemini-4-argon,Vals AI,Gemini 4 Argon Vibe Code Bench v1.1.1,,Gemini 4 Argon Vibe Code Bench v1.1.1,75.4,percent,https://openrouter.ai/google/gemini-4-argon#benchmarks,2026-12-19
